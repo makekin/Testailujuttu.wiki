@@ -6,3 +6,4 @@ Mauris sed libero. Suspendisse facilisis nulla in lacinia laoreet, lorem velit a
 * [strutsi](strutsi)
 * [kroko](kroko)
 * [mörkö](mörkö)
+* [etusivulle](home)
