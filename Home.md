@@ -13,8 +13,8 @@ Sed posuere interdum sem. Quisque ligula eros ullamcorper quis, lacinia quis fac
 
 | eka| toka | kolmas | neljäs | viides |
 |:--:|:--:|:--:|:--:|:--:|
-| a | b | c | d | e |
-| a | b | c | d | e |
+| a | b | c | d | [tästä tokalle sivulle](toinen sivu) |
+| a | b | c | d | [tästä strutsille](strutsi) |
 
 
 * [lammas](lammas)
