@@ -11,7 +11,8 @@ Sed posuere interdum sem. Quisque ligula eros ullamcorper quis, lacinia quis fac
 
 ![hullukisu](https://openclipart.org/image/300px/svg_to_png/133795/003.png&disposition=attachment)
 
-|:--:|:--:|:--:|:--:||:--:|
+| eka| toka | kolmas | neljäs | viides |
+|:--:|:--:|:--:|:--:|:--:|
 | a | b | c | d | e |
 | a | b | c | d | e |
 
